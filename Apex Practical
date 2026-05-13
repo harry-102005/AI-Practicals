@@ -46,3 +46,132 @@ public class TrafficSignalSystem {
 }
 //Run from Anonymous Window:
 //TrafficSignalSystem.signalDetails();
+
+# Practical Title
+
+## Creating an Application in Salesforce.com using Apex Programming Language
+
+---
+
+# Aim
+
+To develop a simple cloud-based application in Salesforce.com using Apex programming language.
+
+---
+
+# Theory
+
+Salesforce is a cloud-based CRM (Customer Relationship Management) platform used for developing business applications. It provides services like storage, databases, networking, and software through the internet.
+
+Salesforce uses the PaaS (Platform as a Service) model, where developers can create and deploy applications without managing hardware or infrastructure.
+
+Apex is an object-oriented programming language developed by Salesforce. It is similar to Java and is used for writing backend logic, automation, and cloud applications.
+
+In this practical, an application is developed using Apex programming language. The program uses variables, methods, classes, and conditional statements to process data and display output.
+
+The Apex code is written and executed using Salesforce Developer Console. Output is displayed using `System.debug()` statements in the debug log.
+
+---
+
+# Objectives
+
+1. To understand Salesforce cloud platform.
+2. To learn Apex programming basics.
+3. To develop cloud applications using Apex.
+4. To understand conditional statements and methods.
+5. To execute and debug Apex programs.
+
+---
+
+# Requirements
+
+* Salesforce Developer Account
+* Internet Connection
+* Salesforce Developer Console
+
+---
+
+# Steps / Procedure
+
+1. Login to Salesforce Developer Account.
+2. Open Developer Console.
+3. Create a new Apex Class.
+4. Write Apex program code.
+5. Save the program.
+6. Open Execute Anonymous Window.
+7. Call the method to execute the program.
+8. Run the program.
+9. Check output in Debug Log.
+
+---
+
+# Algorithm
+
+1. Start the program.
+2. Declare variables.
+3. Accept or assign values.
+4. Use if-else or switch-case conditions.
+5. Process the data.
+6. Display output using `System.debug()`.
+7. Stop the program.
+
+---
+
+# Features of Salesforce
+
+1. Cloud-based platform
+2. Easy application development
+3. Automatic updates
+4. High security
+5. Scalability
+6. Data management
+7. Remote accessibility
+8. Multi-user support
+
+---
+
+# Features of Apex
+
+1. Object-oriented language
+2. Similar to Java
+3. Easy database integration
+4. Supports cloud applications
+5. Secure programming environment
+6. Supports triggers and automation
+
+---
+
+# Advantages
+
+1. No hardware maintenance required
+2. Easy cloud deployment
+3. Automatic scalability
+4. Secure platform
+5. Faster application development
+6. Accessible from anywhere
+7. Cost-effective solution
+
+---
+
+# Disadvantages
+
+1. Requires internet connection
+2. Limited offline access
+3. Dependence on cloud provider
+4. Learning Apex syntax may take time
+
+---
+
+# Applications
+
+1. Customer management systems
+2. Employee management systems
+3. Banking applications
+4. Student management systems
+5. Sales and marketing applications
+
+---
+
+# Result
+
+Thus, the application was successfully developed and executed in Salesforce.com using Apex programming language.
