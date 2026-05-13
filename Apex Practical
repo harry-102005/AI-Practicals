@@ -1,0 +1,48 @@
+//Cloud Computing :
+//Apex Prog Practical code
+
+
+public class TrafficSignalSystem {
+
+    public static void signalDetails() {
+
+        String signal = 'Yellow';
+        String location = 'Pune City';
+        Integer timer = 15;
+
+        System.debug('===== TRAFFIC SIGNAL SYSTEM =====');
+        System.debug('Location: ' + location);
+        System.debug('Signal Color: ' + signal);
+        System.debug('Timer: ' + timer + ' seconds');
+
+        // Traffic Signal Conditions
+        if(signal == 'Red') {
+
+            System.debug('Instruction: STOP');
+            System.debug('Please wait until the signal turns green.');
+
+        }
+        else if(signal == 'Green') {
+
+            System.debug('Instruction: GO');
+            System.debug('You can move safely.');
+
+        }
+        else if(signal == 'Yellow') {
+
+            System.debug('Instruction: SLOW DOWN');
+            System.debug('Signal is about to change.');
+
+        }
+        else {
+
+            System.debug('Traffic Light is Broken');
+            System.debug('Drive carefully and follow traffic police instructions.');
+
+        }
+
+        System.debug('===== THANK YOU =====');
+    }
+}
+//Run from Anonymous Window:
+//TrafficSignalSystem.signalDetails();
