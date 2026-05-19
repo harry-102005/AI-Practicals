@@ -1,0 +1,44 @@
+# Import Libraries
+import pandas as pd
+import seaborn as sns
+from sklearn.preprocessing import LabelEncoder
+
+# Load Dataset
+df = sns.load_dataset('titanic')
+
+# Display Dataset
+print(df.head())
+
+# Shape of Dataset
+print("\nShape:")
+print(df.shape)
+
+# Missing Values
+print("\nMissing Values:")
+print(df.isnull().sum())
+
+# Statistical Summary
+print("\nStatistics:")
+print(df.describe())
+
+# Data Types
+print("\nData Types:")
+print(df.dtypes)
+
+# Fill Missing Age Values
+df['age'].fillna(df['age'].mean(), inplace=True)
+
+# Convert Categorical Data to Numerical
+le = LabelEncoder()
+
+df['sex'] = le.fit_transform(df['sex'])
+
+# Normalize Fare Column
+df['fare'] = (
+    (df['fare'] - df['fare'].min()) /
+    (df['fare'].max() - df['fare'].min())
+)
+
+# Final Output
+print("\nUpdated Dataset:")
+print(df.head())
