@@ -1,0 +1,39 @@
+import pandas as pd
+import seaborn as sns
+import matplotlib.pyplot as plt
+
+# Load Dataset
+df = sns.load_dataset('titanic')
+
+# Display Dataset
+print(df.head())
+
+# Dataset Information
+print(df.info())
+
+# Survival Count Plot
+sns.countplot(x='survived', data=df)
+
+plt.title("Survival Count")
+
+plt.show()
+
+# Passenger Class Plot
+sns.countplot(x='class', data=df)
+
+plt.title("Passenger Class Count")
+
+plt.show()
+
+# Histogram for Fare Distribution
+plt.hist(df['fare'], bins=30)
+
+plt.title("Fare Distribution")
+
+plt.xlabel("Fare")
+
+plt.ylabel("Number of Passengers")
+
+plt.show()
+
+print("Data Visualization completed successfully")
